@@ -19,7 +19,7 @@ CHECKLIST FOR THIS PAGE:
 
 <div class="timeline-entry" markdown>
 
-### [YOUR JOB TITLE] — [YOUR COMPANY / ORGANIZATION]
+### GIS & Natural Resources Technician — Woodlands North Inc.
 *[Month Year] – [Month Year or Present] | [City, Country]*
 
 - [Describe your main responsibility or achievement in one sentence]
